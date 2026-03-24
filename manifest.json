@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "PDF Merger - Password Support",
+  "version": "1.1",
+  "description": "Merge PDFs with support for encrypted files",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "PDF Merger"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self';"
+  },
+  "icons": {
+    "128": "icon.png"
+  }
+}
